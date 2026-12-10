@@ -3,7 +3,7 @@
  "package": "pyeventsystem",
  "version": "1.0.0",
  "title": "مكتبة pyeventsystem للغة APL",
- "description": "مكتبة pyeventsystem للغة APL. كلمات عربية للغة APL تلف حزمة pyeventsystem.",
+ "description": "وسيط أحداث للبرامج بأسماء عربية: المستمعون والواجهات والمعالجة.",
  "entry": "pyeventsystem_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
